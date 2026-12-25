@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bank Tabs</title>
+    <meta name="description" content="Sort 16 Old School RuneScape items into four hidden groups." />
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="puzzles.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Bank Tabs</h1>
+      <p class="intro">Your bank is a mess. Organize into the correct groups of 4 by selecting and then submitting.</p>
+      <nav id="picker" aria-label="Puzzles"></nav>
+      <section class="bank" aria-labelledby="bank-title">
+        <h2 id="bank-title"></h2>
+        <div id="solved"></div>
+        <div id="grid" role="group" aria-label="Items left to sort"></div>
+        <p id="message" role="status"></p>
+        <div id="play">
+          <p id="lives"></p>
+          <div class="controls">
+            <button id="shuffle" type="button">Shuffle</button>
+            <button id="clear" type="button">Deselect all</button>
+            <button id="submit" type="button">Submit</button>
+          </div>
+        </div>
+        <div id="result" hidden>
+          <pre id="share-text" aria-label="Your result"></pre>
+          <div class="controls">
+            <button id="copy" type="button">Copy result</button>
+            <button id="again" type="button">Play again</button>
+            <button id="next" type="button">Next puzzle</button>
+          </div>
+        </div>
+      </section>
+      <footer>Unofficial fan game. Old School RuneScape belongs to Jagex.</footer>
+    </main>
+  </body>
+</html>
