@@ -6,7 +6,7 @@ It is a static site with no build step. The page opens on the day's puzzle, whic
 
 ## Adding a puzzle
 
-Copy a block in `puzzles.js` and follow the rules at the top of that file. Every item needs an icon in `icons/`, named after it in lower case with dashes: "Dinh's bulwark" uses `icons/dinhs-bulwark.png`.
+Copy a block in `puzzles.js` and follow the rules at the top of that file. Every item needs an icon in `icons/`, named after it in lower case with dashes: "Drakan's medallion" uses `icons/drakans-medallion.png`.
 
 ## Publish on GitHub Pages
 

@@ -29,7 +29,7 @@ function shuffled(list) {
 
 const groups = () => PUZZLES[state.puzzle].groups;
 // Every icon is loaded once up front and its element reused, so tiles never
-// flash blank. "Dinh's bulwark" uses icons/dinhs-bulwark.png.
+// flash blank. "Drakan's medallion" uses icons/drakans-medallion.png.
 const icons = new Map();
 for (const item of PUZZLES.flatMap((puzzle) => puzzle.groups.flatMap((group) => group.items))) {
   const img = new Image();
